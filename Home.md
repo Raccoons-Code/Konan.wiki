@@ -1,1 +1,3 @@
-Welcome to the Konan wiki!
+# Welcome to the Konan wiki
+
+- [Privacy](./Privacy)
