@@ -1,4 +1,4 @@
 # Welcome to the Konan wiki
 
 - [Commands](./Commands)
-- [Privacy](./Privacy)
+- [Terms of Service & Privacy](./Terms-of-Service-&-Privacy)

@@ -1,6 +1,6 @@
 # Terms of Service & Privacy
 
-> Last modified: April 3, 2022.
+> Last modified: April 4, 2022.
 
 To be able to work well, I need some information about you and other Discord users. Because of that, I have my Terms of Service so that you are able to see what I get from you and of course, everything that I can do!
 
