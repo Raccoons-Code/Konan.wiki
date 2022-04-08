@@ -2,7 +2,7 @@
 
 # Commands
 
-> Last modified: April 4, 2022.
+> Last modified: April 8, 2022.
 
 ## Application Commands (/) - 23
 
@@ -22,7 +22,7 @@
 
 ***
 
-### Fun - 4
+### Fun - 5
 
 #### echo <`message`>
 
@@ -54,6 +54,12 @@
 > Replies with random imagens.
 
 * [`type`]: Type of random
+
+#### say <`message`>
+
+> Say something in TTS. - Powered by Google TTS.
+
+* <`message`>: The message to say.
 
 ***
 
