@@ -2,7 +2,7 @@
 
 # Commands
 
-> Last modified: April 8, 2022.
+> Last modified: April 17, 2022.
 
 ## Application Commands (/) - 23
 
@@ -89,11 +89,11 @@
   * {`multiplayer`}: Human vs human.
     * <`opponent`>: Choose your opponent.
 
-#### tictactoe [`opponent`]
+#### tictactoe <!-- [`opponent`] -->
 
 > Play a game of TicTacToe with your friends! - Powered by Discord TicTacToe.
 
-* [`opponent`]: Choose your opponent
+<!-- * [`opponent`]: Choose your opponent -->
 
 ***
 
