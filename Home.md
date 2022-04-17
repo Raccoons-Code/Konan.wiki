@@ -28,5 +28,4 @@ With these two new features also came two new ways to distribute roles, enjoy th
 
 However, it is not limited to these resources, learn more by clicking on the links below.
 
-[Complete command list](https://github.com/Raccoons-Code/Konan/wiki/Commands)  
-[Terms of Service & Privacy](https://github.com/Raccoons-Code/Konan/wiki/Terms-of-Service-&-Privacy)
+[Complete command list](https://github.com/Raccoons-Code/Konan/wiki/Commands)
