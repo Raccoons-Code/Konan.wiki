@@ -2,7 +2,7 @@
 
 # Commands
 
-> Last modified: April 17, 2022.
+> Last modified: April 19, 2022.
 
 ## Application Commands (/) - 23
 
@@ -10,7 +10,7 @@
 **Required**: <`foo`>  
 **Sub Command Group | Sub Command**: {`foo`}
 
-***
+---
 
 ### General - 1
 
@@ -18,9 +18,9 @@
 
 > Replies with Help!
 
-* [`command`]: Select a command. - Autocomplete
+- [`command`]: Select a command. - Autocomplete
 
-***
+---
 
 ### Fun - 5
 
@@ -28,40 +28,41 @@
 
 > Replies with your message!
 
-* <`message`>: Message to echo back.
+- <`message`>: Message to echo back.
 
 #### movies {`list` | `search`}
 
 > Search, list and see details of movies.
 
-* {`list`}: List movies.
-  * [`page`]: Page number.
+- {`list`}: List movies.
 
-* {`search`}: Search movies.
-  * <`keyword`>: Search keyword. - Autocomplete
+  - [`page`]: Page number.
+
+- {`search`}: Search movies.
+  - <`keyword`>: Search keyword. - Autocomplete
 
 #### news [`category`] [`journal`] [`language`] [`new`]
 
 > Show news from a journal.
 
-* [`category`]: Category of the journal. - Autocomplete
-* [`journal`]: Journal to show news from. - Autocomplete
-* [`language`]: Language of the journal. - Autocomplete
-* [`new`]: New to search. - Autocomplete
+- [`category`]: Category of the journal. - Autocomplete
+- [`journal`]: Journal to show news from. - Autocomplete
+- [`language`]: Language of the journal. - Autocomplete
+- [`new`]: New to search. - Autocomplete
 
 #### random [`type`]
 
 > Replies with random imagens.
 
-* [`type`]: Type of random
+- [`type`]: Type of random
 
 #### say <`message`>
 
 > Say something in TTS. - Powered by Google TTS.
 
-* <`message`>: The message to say.
+- <`message`>: The message to say.
 
-***
+---
 
 ### Games - 3
 
@@ -69,25 +70,29 @@
 
 > You have 10 chances to guess the number from 1 to 100 that the bot set.
 
-* <`number`>: Integer - Autocomplete
+- <`number`>: Integer - Autocomplete
 
 #### jankenpon {`game` | `spock`}
 
 > Play a game of Jankenpon with your opponent.
 
-* {`game`}: Play a game of Jankenpon with your friends!
-  * {`single`}: Human vs machine.
-    * <`jankenpon`>: Jankenpon.
+- {`game`}: Play a game of Jankenpon with your friends!
 
-  * {`multiplayer`}: Human vs human.
-    * <`opponent`>: Choose your opponent.
+  - {`single`}: Human vs machine.
 
-* {`spock`}: A Spock version of Jankenpon.
-  * {`single`}: Human vs machine.
-    * <`jankenpon`>: Jankenpon.
+    - <`jankenpon`>: Jankenpon.
 
-  * {`multiplayer`}: Human vs human.
-    * <`opponent`>: Choose your opponent.
+  - {`multiplayer`}: Human vs human.
+    - <`opponent`>: Choose your opponent.
+
+- {`spock`}: A Spock version of Jankenpon.
+
+  - {`single`}: Human vs machine.
+
+    - <`jankenpon`>: Jankenpon.
+
+  - {`multiplayer`}: Human vs human.
+    - <`opponent`>: Choose your opponent.
 
 #### tictactoe <!-- [`opponent`] -->
 
@@ -95,162 +100,181 @@
 
 <!-- * [`opponent`]: Choose your opponent -->
 
-***
+---
 
 ### Moderation - 7
 
-#### ban <`user`> [`delete_messages`] [`reason`]
+#### ban {`single` | `chunk`}
 
 > Bans a user from the server.
 
-* <`user`>: The user to be banned.
-* [`delete_messages`]: How much of that person's message history should be deleted.
-* [`reason`]: The reason for banishment, if any.
+- {`single`}: Bans a user from the server.
+
+  - <`user`>: The user to be banned.
+  - [`delete_messages`]: How much of that person's message history should be deleted.
+  - [`reason`]: The reason for banishment, if any.
+
+- {`chunk`}: Bans a chunk of users from the server.
+  - <`users`>: The list of users to ban.
+  - [`delete_messages`]: How much of that person's message history should be deleted.
+  - [`reason`]: The reason for banishment, if any.
 
 #### buttonroles {`setup` | `edit` | `add` | `remove`}
 
 > A command to create a button role.
 
-* {`setup`}: Create a button role.
-  * <`role`>: Role.
-  * [`text`]: Text: Title {0,256} | Description {0,4096} - default: ButtonRoles
-  * [`button_name`]: Button name {0,83} - default: <`role`>
-  * [`button_emoji`]: Button emoji
-  * [`button_disabled`]: Set disabled - default: false
-  * [`button_style`]: Button style - default: PRIMARY
-  * [`channel`]: Channel - default: <`current channel`>
+- {`setup`}: Create a button role.
 
-* {`edit`}: Edit a button role.
-  * {`message`}: Edit a text in a Button role.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`text`>: Text: Title {1,256} | Description {0,4096}
+  - <`role`>: Role.
+  - [`text`]: Text: Title {0,256} | Description {0,4096} - default: ButtonRoles
+  - [`button_name`]: Button name {0,83} - default: <`role`>
+  - [`button_emoji`]: Button emoji
+  - [`button_disabled`]: Set disabled - default: false
+  - [`button_style`]: Button style - default: PRIMARY
+  - [`channel`]: Channel - default: <`current channel`>
 
-  * {`button`}: Edit a button in a Button role.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`button`>: Button - Autocomplete
-    * [`role`]: Select Role
-    * [`button_name`]: Button name {0,83}
-    * [`button_style`]: Button style
-    * [`button_emoji`]: Button emoji
-    * [`button_disabled`]: Set disabled
+- {`edit`}: Edit a button role.
 
-* {`add`}: Add to Button role.
-  * {`button`}: Add a new button in a Button role
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`role`>: Role
-    * [`button_name`]: Button name {0,83} - default: <`role`>
-    * [`button_style`]: Button style - default: PRIMARY
-    * [`button_emoji`]: Button emoji
-    * [`button_disabled`]: Set disabled - default: false
+  - {`message`}: Edit a text in a Button role.
 
-* {`remove`}: Remove from a Button role.
-  * {`button`}: Remove a button from a Button role
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`button`>: Button - Autocomplete
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`text`>: Text: Title {1,256} | Description {0,4096}
+
+  - {`button`}: Edit a button in a Button role.
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`button`>: Button - Autocomplete
+    - [`role`]: Select Role
+    - [`button_name`]: Button name {0,83}
+    - [`button_style`]: Button style
+    - [`button_emoji`]: Button emoji
+    - [`button_disabled`]: Set disabled
+
+- {`add`}: Add to Button role.
+
+  - {`button`}: Add a new button in a Button role
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`role`>: Role
+    - [`button_name`]: Button name {0,83} - default: <`role`>
+    - [`button_style`]: Button style - default: PRIMARY
+    - [`button_emoji`]: Button emoji
+    - [`button_disabled`]: Set disabled - default: false
+
+- {`remove`}: Remove from a Button role.
+  - {`button`}: Remove a button from a Button role
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`button`>: Button - Autocomplete
 
 #### clear <`amount`> [`channel`]
 
 > Deletes up to 1000 channel messages at once.
 
-* <`amount`>: Amount of messages.
-* [`channel`]: Select a channel to clear.
+- <`amount`>: Amount of messages.
+- [`channel`]: Select a channel to clear.
 
 #### kick <`user`> [`reason`]
 
 > Kicks a user from the server.
 
-* <`user`>: The user to kick.
-* [`reason`]: Reason for kick.
+- <`user`>: The user to kick.
+- [`reason`]: Reason for kick.
 
 #### selectroles {`setup` | `edit` | `add` | `remove`}
 
 > A command to create a select menu for roles.
 
-* {`setup`}: Create a select menu for roles.
-  * <`role`>: Role.
-  * [`item_name`]: Item name {0,83} - default: <`role`>
-  * [`item_description`]: Item description {0,100}
-  * [`item_emoji`]: Item emoji
-  * [`menu_disabled`]: Set menu disabled - default: false
-  * [`menu_place_holder`]: Menu place holder
-  * [`text`]: Text: Title {0,256} | Description {0,4096} - default: SelectRoles
-  * [`channel`] - Channel: default: <`current channel`>
+- {`setup`}: Create a select menu for roles.
 
-* {`edit`}: Edit a select menu for roles.
-  * {`message`}: Edit a text in a Select menu role.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`text`>: Text: Title {1,256} | Description {0,4096}
+  - <`role`>: Role.
+  - [`item_name`]: Item name {0,83} - default: <`role`>
+  - [`item_description`]: Item description {0,100}
+  - [`item_emoji`]: Item emoji
+  - [`menu_disabled`]: Set menu disabled - default: false
+  - [`menu_place_holder`]: Menu place holder
+  - [`text`]: Text: Title {0,256} | Description {0,4096} - default: SelectRoles
+  - [`channel`] - Channel: default: <`current channel`>
 
-  * {`menu`}: Edit a select menu.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`menu`>: Select menu - Autocomplete
-    * [`menu_disabled`]: Set menu disabled
-    * [`menu_place_holder`]: Menu place holder
+- {`edit`}: Edit a select menu for roles.
 
-  * {`item`}: Edit a selete menu item.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`menu`>: Select a menu. - Autocomplete
-    * <`item`>: Select a menu item. - Autocomplete
-    * [`role`]: Select a Role
-    * [`item_name`]: Item name {0,83}
-    * [`item_description`]: Item description {0,100}
-    * [`item_emoji`]: Item emoji
+  - {`message`}: Edit a text in a Select menu role.
 
-* {`add`}: Add to Select menu.
-  * {`menu`}: Add a Select menu.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`role`>: Role.
-    * [`item_name`]: Item name {0,83} - default: <`role`>
-    * [`item_description`]: Item description {0,100}
-    * [`item_emoji`]: Item emoji
-    * [`menu_disabled`]: Set menu disabled - default: false
-    * [`menu_place_holder`]: Menu place holder
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`text`>: Text: Title {1,256} | Description {0,4096}
 
-  * {`item`}: Add a item in a Select menu.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`menu`>: Select a menu. - Autocomplete
-    * <`role`>: Role
-    * [`item_name`]: Item name {1,83} - default: <`role`>
-    * [`item_description`]: Item description {1,100}
-    * [`item_emoji`]: Item emoji
+  - {`menu`}: Edit a select menu.
 
-* {`remove`}: Remove from a Select menu.
-  * {`menu`}: Remove a Select menu.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`menu`>: Select a menu. - Autocomplete
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`menu`>: Select menu - Autocomplete
+    - [`menu_disabled`]: Set menu disabled
+    - [`menu_place_holder`]: Menu place holder
 
-  * {`item`}: Remove a item in a Select menu.
-    * <`channel`>: Channel
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * <`menu`>: Select a menu. - Autocomplete
-    * <`item`>: Select a menu item. - Autocomplete
+  - {`item`}: Edit a selete menu item.
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`menu`>: Select a menu. - Autocomplete
+    - <`item`>: Select a menu item. - Autocomplete
+    - [`role`]: Select a Role
+    - [`item_name`]: Item name {0,83}
+    - [`item_description`]: Item description {0,100}
+    - [`item_emoji`]: Item emoji
+
+- {`add`}: Add to Select menu.
+
+  - {`menu`}: Add a Select menu.
+
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`role`>: Role.
+    - [`item_name`]: Item name {0,83} - default: <`role`>
+    - [`item_description`]: Item description {0,100}
+    - [`item_emoji`]: Item emoji
+    - [`menu_disabled`]: Set menu disabled - default: false
+    - [`menu_place_holder`]: Menu place holder
+
+  - {`item`}: Add a item in a Select menu.
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`menu`>: Select a menu. - Autocomplete
+    - <`role`>: Role
+    - [`item_name`]: Item name {1,83} - default: <`role`>
+    - [`item_description`]: Item description {1,100}
+    - [`item_emoji`]: Item emoji
+
+- {`remove`}: Remove from a Select menu.
+
+  - {`menu`}: Remove a Select menu.
+
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`menu`>: Select a menu. - Autocomplete
+
+  - {`item`}: Remove a item in a Select menu.
+    - <`channel`>: Channel
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - <`menu`>: Select a menu. - Autocomplete
+    - <`item`>: Select a menu item. - Autocomplete
 
 #### timeout <`user`> <`time`> [`reason`]
 
 > Temporarily mutes a user.
 
-* <`user`>: The user to timeout.
-* <`time`>: Time to timeout the user.
-* [`reason`]: Reason for timeout.
+- <`user`>: The user to timeout.
+- <`time`>: Time to timeout the user.
+- [`reason`]: Reason for timeout.
 
 #### unban <`user`> [`reason`]
 
 > Revokes the ban from the selected user.
 
-* <`user`>: User ID - Autocomplete
-* [`reason`]: Unban reason
+- <`user`>: User ID - Autocomplete
+- [`reason`]: Unban reason
 
-***
+---
 
 ### Utilities - 8
 
@@ -258,70 +282,75 @@
 
 > Replies with the user\'s profile picture.
 
-* [`user`]: Select user to display avatar.
+- [`user`]: Select user to display avatar.
 
 #### backup {`create` | `delete` | `list` | `restore` | `update`}
 
 > Make backup for your server - Powered by Discord Backup.
 
-* {`create`}: Create a new backup. Only on server!
+- {`create`}: Create a new backup. Only on server!
 
-* {`delete`}: If you are on a server, you will manage server backups.
-  * {`server`}: Delete backups from a server
-    * <`id`>: Server ID - Autocomplete
-  * {`backup`}: Delete backup
-    * <`key`>: Backup key - Autocomplete
+- {`delete`}: If you are on a server, you will manage server backups.
 
-* {`list`}: If you are on a server, this shows the backups for that server.
+  - {`server`}: Delete backups from a server
+    - <`id`>: Server ID - Autocomplete
+  - {`backup`}: Delete backup
+    - <`key`>: Backup key - Autocomplete
 
-* {`restore`}: If you are on a server, you will manage server backups.
-  * {`backup`}: Restore server
-    * <`key`>: Backup key - Autocomplete
-    * [`clear_server`]: Clear server before restore?
+- {`list`}: If you are on a server, this shows the backups for that server.
 
-* {`update`}: Update a backup of server. Only on server!
-  * <`key`>: Backup key - Autocomplete
+- {`restore`}: If you are on a server, you will manage server backups.
+
+  - {`backup`}: Restore server
+    - <`key`>: Backup key - Autocomplete
+    - [`clear_server`]: Clear server before restore?
+
+- {`update`}: Update a backup of server. Only on server!
+  - <`key`>: Backup key - Autocomplete
 
 #### embed {`send` | `edit`}
 
 > Send a embed message
 
-* {`send`}: Send a message with embed
-  * <`embed`>: Set embed: Title {0,256} | Description {0,4096}
-  * [`channel`]: Select a channel.
-  * [`content`]: Set content
-  * [`image_url`]: Image URL
+- {`send`}: Send a message with embed
 
-* {`edit`}: Edit a message with embed
-  * {`embed`}: Edit a embed.
-    * <`channel`>: Select a channel.
-    * <`message_id`>: Message ID - Message URL - Autocomplete
-    * [`embed`]: Set embed: Title {0,256} | Description {0,4096}
-    * [`content`]: Set content
-    * [`image_url`]: Image URL
+  - <`embed`>: Set embed: Title {0,256} | Description {0,4096}
+  - [`channel`]: Select a channel.
+  - [`content`]: Set content
+  - [`image_url`]: Image URL
+
+- {`edit`}: Edit a message with embed
+  - {`embed`}: Edit a embed.
+    - <`channel`>: Select a channel.
+    - <`message_id`>: Message ID - Message URL - Autocomplete
+    - [`embed`]: Set embed: Title {0,256} | Description {0,4096}
+    - [`content`]: Set content
+    - [`image_url`]: Image URL
 
 #### info {`application` | `channel` | `role` | `server`}
 
 > Server or user info.
 
-* {`application`}: Bot info.
+- {`application`}: Bot info.
 
-* {`channel`}: Channel info.
-  * [`channel`]: Select channel.
+- {`channel`}: Channel info.
 
-* {`role`}: Role info.
-  * <`role`>: Select role.
+  - [`channel`]: Select channel.
 
-* {`server`}: Server info.
+- {`role`}: Role info.
 
-* {`user`}: User info.
-  * [`user`]: Select user.
+  - <`role`>: Select role.
+
+- {`server`}: Server info.
+
+- {`user`}: User info.
+  - [`user`]: Select user.
 
 #### number_is_prime <`number`>
 
 > Verify if number is prime.
 
-* <`number`>: Write a integer. Below 1,000,000,000 shows all numbers.
+- <`number`>: Write a integer. Below 1,000,000,000 shows all numbers.
 
 #### ping
 
@@ -331,13 +360,13 @@
 
 > Translate text from one language to another. - Powered by Google Translate Api.
 
-* <`from`>: The language to translate from. - Autocomplete
-* <`to`>: The language to translate to. - Autocomplete
-* <`text`>: The text to translate. - Autocomplete
+- <`from`>: The language to translate from. - Autocomplete
+- <`to`>: The language to translate to. - Autocomplete
+- <`text`>: The text to translate. - Autocomplete
 
 #### party <`activity`> [`channel`]
 
 > Create an activity party together - Powered by Discord Together.
 
-* <`activity`>: Select activity. - Autocomplete
-* [`channel`]: Select a voice channel.
+- <`activity`>: Select activity. - Autocomplete
+- [`channel`]: Select a voice channel.
