@@ -39,6 +39,7 @@
   - [`page`]: Page number.
 
 - {`search`}: Search movies.
+
   - <`keyword`>: Search keyword. - Autocomplete
 
 #### news [`category`] [`journal`] [`language`] [`new`]
@@ -52,7 +53,7 @@
 
 #### random [`type`]
 
-> Replies with random imagens.
+> Replies with random images.
 
 - [`type`]: Type of random
 
@@ -83,6 +84,7 @@
     - <`jankenpon`>: Jankenpon.
 
   - {`multiplayer`}: Human vs human.
+
     - <`opponent`>: Choose your opponent.
 
 - {`spock`}: A Spock version of Jankenpon.
@@ -92,6 +94,7 @@
     - <`jankenpon`>: Jankenpon.
 
   - {`multiplayer`}: Human vs human.
+
     - <`opponent`>: Choose your opponent.
 
 #### tictactoe [`opponent`]
@@ -115,6 +118,7 @@
   - [`reason`]: The reason for banishment, if any.
 
 - {`chunk`}: Bans a chunk of users from the server.
+
   - <`users`>: The list of users to ban.
   - [`delete_messages`]: How much of that person's message history should be deleted.
   - [`reason`]: The reason for banishment, if any.
@@ -127,7 +131,7 @@
 
   - <`role`>: Role.
   - [`text`]: Text: Title {0,256} | Description {0,4096} - default: ButtonRoles
-  - [`button_name`]: Button name {0,83} - default: <`role`>
+  - [`button_name`]: Button name {0,63} - default: <`role`>
   - [`button_emoji`]: Button emoji
   - [`button_disabled`]: Set disabled - default: false
   - [`button_style`]: Button style - default: PRIMARY
@@ -142,11 +146,12 @@
     - <`text`>: Text: Title {1,256} | Description {0,4096}
 
   - {`button`}: Edit a button in a Button role.
+
     - <`channel`>: Channel
     - <`message_id`>: Message ID - Message URL - Autocomplete
     - <`button`>: Button - Autocomplete
     - [`role`]: Select Role
-    - [`button_name`]: Button name {0,83}
+    - [`button_name`]: Button name {0,63}
     - [`button_style`]: Button style
     - [`button_emoji`]: Button emoji
     - [`button_disabled`]: Set disabled
@@ -154,6 +159,7 @@
 - {`add`}: Add to Button role.
 
   - {`button`}: Add a new button in a Button role
+
     - <`channel`>: Channel
     - <`message_id`>: Message ID - Message URL - Autocomplete
     - <`role`>: Role
@@ -163,7 +169,9 @@
     - [`button_disabled`]: Set disabled - default: false
 
 - {`remove`}: Remove from a Button role.
+
   - {`button`}: Remove a button from a Button role
+
     - <`channel`>: Channel
     - <`message_id`>: Message ID - Message URL - Autocomplete
     - <`button`>: Button - Autocomplete
@@ -213,7 +221,8 @@
     - [`menu_disabled`]: Set menu disabled
     - [`menu_place_holder`]: Menu place holder
 
-  - {`item`}: Edit a selete menu item.
+  - {`item`}: Edit a select menu item.
+
     - <`channel`>: Channel
     - <`message_id`>: Message ID - Message URL - Autocomplete
     - <`menu`>: Select a menu. - Autocomplete
@@ -237,6 +246,7 @@
     - [`menu_place_holder`]: Menu place holder
 
   - {`item`}: Add a item in a Select menu.
+
     - <`channel`>: Channel
     - <`message_id`>: Message ID - Message URL - Autocomplete
     - <`menu`>: Select a menu. - Autocomplete
@@ -254,6 +264,7 @@
     - <`menu`>: Select a menu. - Autocomplete
 
   - {`item`}: Remove a item in a Select menu.
+
     - <`channel`>: Channel
     - <`message_id`>: Message ID - Message URL - Autocomplete
     - <`menu`>: Select a menu. - Autocomplete
@@ -293,8 +304,11 @@
 - {`delete`}: If you are on a server, you will manage server backups.
 
   - {`server`}: Delete backups from a server
+
     - <`id`>: Server ID - Autocomplete
+
   - {`backup`}: Delete backup
+
     - <`key`>: Backup key - Autocomplete
 
 - {`list`}: If you are on a server, this shows the backups for that server.
@@ -302,10 +316,12 @@
 - {`restore`}: If you are on a server, you will manage server backups.
 
   - {`backup`}: Restore server
+
     - <`key`>: Backup key - Autocomplete
     - [`clear_server`]: Clear server before restore?
 
 - {`update`}: Update a backup of server. Only on server!
+
   - <`key`>: Backup key - Autocomplete
 
 #### embed {`send` | `edit`}
@@ -320,7 +336,9 @@
   - [`image_url`]: Image URL
 
 - {`edit`}: Edit a message with embed
+
   - {`embed`}: Edit a embed.
+
     - <`channel`>: Select a channel.
     - <`message_id`>: Message ID - Message URL - Autocomplete
     - [`embed`]: Set embed: Title {0,256} | Description {0,4096}
@@ -344,6 +362,7 @@
 - {`server`}: Server info.
 
 - {`user`}: User info.
+
   - [`user`]: Select user.
 
 #### number_is_prime <`number`>
