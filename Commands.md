@@ -2,9 +2,9 @@
 
 # Commands
 
-> Last modified: April 20, 2022.
+> Last modified: April 21, 2022.
 
-## Application Commands (/) - 23
+## Application Commands (/) - 24
 
 **Optional**: [`foo`]  
 **Required**: <`foo`>  
