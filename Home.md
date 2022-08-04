@@ -14,10 +14,6 @@ Autocomplete is a new feature in Discord. With it you can search for something l
 
 YES! This app is multilingual, help us translate to your language by [clicking here](https://crowdin.com/project/konan).
 
-### Backup to your server
-
-This application has, in principle, one of the best features: Backup. Backup your server and restore anytime, all backups are linked to the server owner, not limited to the current server.
-
 ### Buttons and select menus
 
 Reaction navigation with emojis is a thing of the past, buttons and select menus are here and it is now much more intuitive to navigate pages and categories easily.
