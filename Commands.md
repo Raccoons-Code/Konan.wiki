@@ -2,9 +2,9 @@
 
 # Commands
 
-Last modified: July 14, 2022
+Last modified: August 22, 2022
 
-## Application Commands (/) - 25
+## Application Commands (/) - 27
 
 **Optional**: [`foo`]  
 **Required**: <`foo`>  
@@ -21,7 +21,7 @@ Last modified: July 14, 2022
 
 ---
 
-### Game - 3
+### Game - 5
 
 #### guess <`number`>
 
@@ -48,10 +48,23 @@ Last modified: July 14, 2022
   - {`multiplayer`}: Human vs human.
     - <`opponent`>: Choose your opponent.
 
+#### memory [`mode`] [`opponent`] [`emojis`]
+
+> Memory Game
+- [`mode`]: Choose the game mode.
+- [`opponent`]: Choose the opponent.
+- [`emojis`]: Choose the game emojis. - `Autocomplete`
+
 #### tictactoe [`opponent`]
 
 > Play a game of Tic Tac Toe with your friends! - Powered by Discord TicTacToe.
 - [`opponent`]: Choose an opponent.
+
+#### wordle [`word_size`] [`add_players`]
+
+> The game of wordle.
+- [`word_size`]: The size of the word to be drawn. default: 4
+- [`add_players`]: Add players to the game. Format: `id` `@user`
 
 ---
 
@@ -68,6 +81,7 @@ Last modified: July 14, 2022
 
 - {`list`}: List all movies.
   - [`page`]: The page of the list.
+  - [`sort`]: The sort order of the list.
 
 - {`search`}: Search the movies.
   - <`keyword`>: The keyword to search. - `Autocomplete`
@@ -96,6 +110,8 @@ Last modified: July 14, 2022
 
 #### ban {`single`  | `chunk`}
 
+- Required permissions: Ban Members
+
 > Bans a user from the server.
 
 - {`single`}: Bans a user.
@@ -109,6 +125,8 @@ Last modified: July 14, 2022
   - [`reason`]: The reason for the ban.
 
 #### buttonroles {`create`  | `edit`  | `add`  | `remove`  | `bulk`}
+
+- Required permissions: Manage Roles
 
 > Manage button roles.
 
@@ -175,11 +193,15 @@ Last modified: July 14, 2022
 
 #### clear <`amount`> [`channel`]
 
+- Required permissions: Manage Messages
+
 > Deletes up to 1000 channel messages at once.
 - <`amount`>: The amount of messages to delete.
 - [`channel`]: Select a channel to clear.
 
 #### kick <`user`> [`reason`]
+
+- Required permissions: Kick Members
 
 > Kicks a user from the server.
 - <`user`>: The user to kick.
@@ -187,14 +209,16 @@ Last modified: July 14, 2022
 
 #### selectroles {`create`  | `edit`  | `add`  | `remove`  | `bulk`}
 
+- Required permissions: Manage Roles
+
 > Manage roles with a select menu.
 
 - {`create`}: Create a select menu.
   - <`role`>: Select a role to add to the select menu.
-  - [`item_name`]: The name of the item. {0,83} - default: <role>
-  - [`item_description`]: The description of the item. {0,100}
-  - [`item_default`]: Used to always add this role with other roles.
-  - [`item_emoji`]: The emoji of the item.
+  - [`option_name`]: The name of the option. {0,83} - default: <role>
+  - [`option_description`]: The description of the option. {0,100}
+  - [`option_default`]: Used to always add this role with other roles.
+  - [`option_emoji`]: The emoji of the option.
   - [`menu_disabled`]: Whether the menu is disabled.
   - [`menu_place_holder`]: The placeholder of the menu. {0,150}
   - [`text`]: The text of the message. Title {0,256} | Description {0,4096} - default: SelectRoles
@@ -214,16 +238,16 @@ Last modified: July 14, 2022
     - [`menu_disabled`]: Whether the menu is disabled.
     - [`menu_place_holder`]: The place holder of the menu. {0,150}
 
-  - {`item`}: Edit the item of the Select roles.
-    - <`channel`>: Select the channel of the item.
+  - {`option`}: Edit the option of the Select roles.
+    - <`channel`>: Select the channel of the option.
     - <`message_id`>: Message ID | Message URL - `Autocomplete`
-    - <`menu`>: Select the menu of the item. - `Autocomplete`
-    - <`item`>: Select the item. - `Autocomplete`
+    - <`menu`>: Select the menu of the option. - `Autocomplete`
+    - <`option`>: Select the option. - `Autocomplete`
     - [`role`]: Select a new role.
-    - [`item_name`]: Input a new name for the item. {0,83}
-    - [`item_description`]: Input a new description for the item. {0,100}
-    - [`item_default`]: Used to always add this role with other roles.
-    - [`item_emoji`]: Input a new emoji for the item.
+    - [`option_name`]: Input a new name for the option. {0,83}
+    - [`option_description`]: Input a new description for the option. {0,100}
+    - [`option_default`]: Used to always add this role with other roles.
+    - [`option_emoji`]: Input a new emoji for the option.
 
 - {`add`}: Add to the Select roles.
 
@@ -231,22 +255,22 @@ Last modified: July 14, 2022
     - <`channel`>: Select the channel of the menu.
     - <`message_id`>: Message ID | Message URL - `Autocomplete`
     - <`role`>: Select a role to add to the menu.
-    - [`item_name`]: The name of the item. {0,83} - default: <role>
-    - [`item_description`]: The description of the item. {0,100}
-    - [`item_default`]: Used to always add this role with other roles.
-    - [`item_emoji`]: The emoji of the item.
+    - [`option_name`]: The name of the option. {0,83} - default: <role>
+    - [`option_description`]: The description of the option. {0,100}
+    - [`option_default`]: Used to always add this role with other roles.
+    - [`option_emoji`]: The emoji of the option.
     - [`menu_disabled`]: Whether the menu is disabled.
     - [`menu_place_holder`]: The place holder of the menu. {0,150}
 
-  - {`item`}: Add an item to the Select roles.
-    - <`channel`>: Select the channel of the item.
+  - {`option`}: Add an option to the Select roles.
+    - <`channel`>: Select the channel of the option.
     - <`message_id`>: Message ID | Message URL - `Autocomplete`
-    - <`menu`>: Select the menu of the item. - `Autocomplete`
-    - <`role`>: Select a role to add to the item.
-    - [`item_name`]: The name of the item. {0,83} - default: <role>
-    - [`item_description`]: The description of the item. {0,100}
-    - [`item_default`]: Used to always add this role with other roles.
-    - [`item_emoji`]: The emoji of the item.
+    - <`menu`>: Select the menu of the option. - `Autocomplete`
+    - <`role`>: Select a role to add to the option.
+    - [`option_name`]: The name of the option. {0,83} - default: <role>
+    - [`option_description`]: The description of the option. {0,100}
+    - [`option_default`]: Used to always add this role with other roles.
+    - [`option_emoji`]: The emoji of the option.
 
 - {`remove`}: Remove from the Select roles.
 
@@ -255,11 +279,11 @@ Last modified: July 14, 2022
     - <`message_id`>: Message ID | Message URL - `Autocomplete`
     - <`menu`>: Select the menu to remove. - `Autocomplete`
 
-  - {`item`}: Remove an item from the Select roles.
-    - <`channel`>: Select the channel of the item.
+  - {`option`}: Remove an option from the Select roles.
+    - <`channel`>: Select the channel of the option.
     - <`message_id`>: Message ID | Message URL - `Autocomplete`
-    - <`menu`>: Select the menu of the item. - `Autocomplete`
-    - <`item`>: Select the item to remove. - `Autocomplete`
+    - <`menu`>: Select the menu of the option. - `Autocomplete`
+    - <`option`>: Select the option to remove. - `Autocomplete`
 
 - {`bulk`}: Bulk manage Select roles.
 
@@ -284,12 +308,16 @@ Last modified: July 14, 2022
 
 #### timeout <`user`> <`time`> [`reason`]
 
+- Required permissions: Timeout Members
+
 > Temporarily mute a user.
 - <`user`>: The user to mute.
 - <`time`>: The time to mute the user for.
 - [`reason`]: The reason to mute the user.
 
 #### unban <`user`> [`reason`]
+
+- Required permissions: Ban Members
 
 > Revoke a user's ban.
 - <`user`>: User ID - `Autocomplete`
@@ -304,37 +332,21 @@ Last modified: July 14, 2022
 > Replies with the user's profile picture.
 - [`user`]: Select a user to get their profile picture.
 
-#### backup {`create`  | `delete`  | `list`  | `restore`  | `update`}
-
-> Make backup for your server - Powered by Discord Backup.
-
-- {`create`}: Create a new backup. Only on server!
-
-- {`delete`}: If you are on a server, you will manage server backups.
-
-  - {`server`}: Delete backups from a server.
-    - <`id`>: The id of the server to delete. - `Autocomplete`
-
-  - {`backup`}: Delete a backup.
-    - <`key`>: The key of the backup to delete. - `Autocomplete`
-
-- {`list`}: If you are on a server, this shows the backups for that server.
-
-- {`restore`}: If you are on a server, you will manage server backups.
-
-  - {`backup`}: Restore a backup.
-    - <`key`>: The key of the backup to restore. - `Autocomplete`
-    - [`clear_server`]: Clear the server before restoring?
-
-- {`update`}: Update a backup. Only on server!
-  - <`key`>: The key of the backup to update. - `Autocomplete`
-
-#### bitfield {`permissions`}
+#### bitfield {`permissions`  | `intents`}
 
 > Bitfield of the specified rules.
 
 - {`permissions`}: Bitfield of the permissions.
   - [`role`]: Role to get the permissions from.
+  - [`user`]: User to get the permissions from.
+  - [`bits`]: Permissions to get the bitfield of.
+
+- {`intents`}: Bitfield of the intents.
+  - [`bits`]: Intents to get the bitfield of.
+
+#### calculator
+
+> Opens a calculator
 
 #### embed {`send`  | `edit`}
 
@@ -355,11 +367,11 @@ Last modified: July 14, 2022
     - [`embed`]: The embed to edit. Title {0,256} | Description {0,4096}
     - [`content`]: The content of the message.
 
-#### info {`application`  | `channel`  | `role`  | `server`  | `user`}
+#### info {`app`  | `channel`  | `role`  | `server`  | `user`}
 
 > Show the info message.
 
-- {`application`}: Show the bot info.
+- {`app`}: Show the bot info.
 
 - {`channel`}: Show the channel info.
   - [`channel`]: Select a channel to show the info for.
