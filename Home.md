@@ -21,7 +21,3 @@ Reaction navigation with emojis is a thing of the past, buttons and select menus
 With these two new features also came two new ways to distribute roles, enjoy the Button Roles and Select Roles commands to better manage your server.
 
 ![Buttons and Select Menu](https://cdn.discordapp.com/attachments/962182188739199046/962183411320107028/unknown.png)
-
-However, it is not limited to these resources, learn more by clicking on the links below.
-
-[Complete command list](./Commands)
